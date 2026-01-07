@@ -46,7 +46,4 @@ Click below to view the **live interactive dashboard online**:
 - **Power BI Service (Publish to web)**  
 - **Superstore dataset from Kaggle**
 
----
 
-## Author
-- **Your Name / GitHub:** [suwukunasvessel](https://github.com/suwukunasvessel)
